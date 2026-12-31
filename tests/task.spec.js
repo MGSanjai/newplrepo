@@ -13,8 +13,6 @@ import {test} from '@playwright/test';
    await page.locator('#userNumber').type('8248547469');
            await page.waitForTimeout(1000);
    await page.locator('#dateOfBirthInput').fill('07 Dec 2000');
-
-   await page.locator('//div[@class="subjects-auto-complete__multi-value__label css-9jq23d"]').();
            await page.waitForTimeout(1000);
     await page.locator ('//input[@id="hobbies-checkbox-3"]').click();      
            await page.waitForTimeout(1000);
